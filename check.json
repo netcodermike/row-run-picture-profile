@@ -1,0 +1,9 @@
+{
+  "command": [
+    "{native}"
+  ],
+  "sample": "sample.txt",
+  "invalid": "invalid.txt",
+  "expected": "row\twidth\truns\tencoded_bytes\n1\t12\t1\t4\n2\t12\t4\t15\n3\t12\t4\t15\n4\t12\t2\t7\n5\t12\t1\t4\nGrid: 12 x 5 | Raw bytes: 60 | Encoded bytes: 45\nSymbols: #=14 +=28 .=18\n",
+  "arguments": []
+}
